@@ -13,4 +13,4 @@ def single_neuron_model(features: list[list[float]], labels: list[int], weights:
     probabilities = 1 / (1 + np.exp(-z))
     mse = np.mean((probabilities - labels) ** 2)
 
-    return probabilities, mse
+    return np.round(probabilities, 4), np.round(mse, 4)
